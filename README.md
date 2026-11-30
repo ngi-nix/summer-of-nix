@@ -268,6 +268,7 @@ Consulted and informed: [Nix Community Steering Committee](https://github.com/Ni
 
 ## Annual reports
 
+- [Report: 2026 Summer of Nix](./2026/report.pdf)
 - [Report: 2025 Summer of Nix](./2025/report.pdf)
 - [Report: 2024 Summer of Nix](./2024/report.pdf)
 - [Report: 2023 Summer of Nix](./2023/report.pdf)
