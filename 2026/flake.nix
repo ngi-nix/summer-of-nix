@@ -42,6 +42,7 @@
     in
     {
       packages.${system} = {
+        report = mkReport "report";
         repository-report-2024-02-2026-01 = mkReport "repository-report-2024-02-2026-01";
         repository-report-2025 = mkReport "repository-report-2025";
         repository-report-review-rp2 = mkReport "repository-report-review-rp2";
