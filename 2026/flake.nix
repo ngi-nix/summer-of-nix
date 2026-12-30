@@ -46,6 +46,7 @@
         repository-report-2024-02-2026-01 = mkReport "repository-report-2024-02-2026-01";
         repository-report-2025 = mkReport "repository-report-2025";
         repository-report-review-rp2 = mkReport "repository-report-review-rp2";
+        repository-report-core-rp2 = mkReport "repository-report-core-rp2";
         ngi-partner-report-entrust-rp2 = mkReport "ngi-partner-report-entrust-rp2";
         ngi-partner-report-commons-rp2 = mkReport "ngi-partner-report-commons-rp2";
         ngi-partner-report-review-rp2 = mkReport "ngi-partner-report-review-rp2";
